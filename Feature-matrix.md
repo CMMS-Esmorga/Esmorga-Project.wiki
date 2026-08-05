@@ -5,9 +5,9 @@
 | Recovery pass                    | ✅         | ✅          | ✅             | ❌  |
 | Event List                       | ✅         | ✅          | ✅             | ✅  |
 | Event Details                    | ✅         | ✅          | ✅             | ✅  |
-| My Events (Attendee)             | ✅         | ✅          | ✅             | ✅  |
-| My Events (Attendee) Details     | ✅         | ✅          | ✅             | ✅  |
-| Create Event                     | ✅         | ✅          | ✅             | ✅  |
-| Profile                          | ✅         | ✅          | ✅             | ✅  |
-| My Events (Admin)                | ✅         | ✅          | ✅             | ✅  |
-| My Events (Admin) Details        | ✅         | ✅          | ✅             | ✅  |
+| My Events (Attendee)             | ✅         | ✅          | ✅             | ❌  |
+| My Events (Attendee) Details     | ✅         | ✅          | ✅             | ❌  |
+| Create Event                     | ✅         | ✅          | ❌             | ❌  |
+| Profile                          | ✅         | ✅          | ✅             | ❌  |
+| My Events (Admin)                | ✅         | ✅          | ✅             | ❌  |
+| My Events (Admin) Details        | ✅         | ✅          | ✅             | ❌  |
