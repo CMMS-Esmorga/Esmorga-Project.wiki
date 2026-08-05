@@ -7,7 +7,7 @@
 | Event Details                    | ✅         | ✅          | ✅             | ✅  |
 | My Events (Attendee)             | ✅         | ✅          | ✅             | ❌  |
 | My Events (Attendee) Details     | ✅         | ✅          | ✅             | ❌  |
-| Create Event                     | ✅         | ✅          | ❌             | ❌  |
+| Create Event                     | ✅         | ✅          | ⚠️             | ❌  |
 | Profile                          | ✅         | ✅          | ✅             | ❌  |
-| My Events (Admin)                | ✅         | ✅          | ✅             | ❌  |
-| My Events (Admin) Details        | ✅         | ✅          | ✅             | ❌  |
+| My Events (Admin)                | ✅         | ✅          | ?              | ❌  |
+| My Events (Admin) Details        | ✅         | ✅          | ?              | ❌  |
