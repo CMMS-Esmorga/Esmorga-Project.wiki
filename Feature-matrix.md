@@ -7,8 +7,8 @@
 | Event List                       | ✅         | ✅          | ✅             | ✅  |
 | Event Details                    | ✅         | ✅          | ✅             | ✅  |
 | Join event                       | ✅         | ✅          | ✅             | ❌  |
-| My Events (Attendee)             | ❌         | ✅          | ✅             | ❌  |
-| My Events (Attendee) Details     | ❌         | ✅          | ✅             | ❌  |
+| My Events (Attendee)             | ✅         | ✅          | ✅             | ❌  |
+| My Events (Attendee) Details     | ✅         | ✅          | ✅             | ❌  |
 | Create Event                     | ❌         | ✅          | ⚠️             | ❌  |
 | Profile                          | ⚠️         | ✅          | ✅             | ❌  |
 | My Events (Admin)                | ?          | ✅          | ?              | ❌  |
