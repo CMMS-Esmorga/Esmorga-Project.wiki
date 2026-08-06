@@ -11,3 +11,4 @@
 | Profile                          | ✅         | ✅          | ✅             | ❌  |
 | My Events (Admin)                | ✅         | ✅          | ?              | ❌  |
 | My Events (Admin) Details        | ✅         | ✅          | ?              | ❌  |
+| My Events (Admin) Attendees      | ✅         | ✅          | ✅             | ❌  |
