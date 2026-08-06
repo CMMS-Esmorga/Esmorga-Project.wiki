@@ -1,5 +1,6 @@
 | Feature                          | iOS Native | iOS Flutter | Android Native | KMP |
 |----------------------------------|------------|-------------|----------------|-----|
+| Guest user mode                  | ✅         | ✅          | ✅             | ✅  |
 | Registration                     | ✅         | ✅          | ✅             | ✅  |
 | Login                            | ✅         | ✅          | ✅             | ✅  |
 | Recovery pass                    | ✅         | ✅          | ✅             | ❌  |
