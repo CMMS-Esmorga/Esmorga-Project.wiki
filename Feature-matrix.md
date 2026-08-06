@@ -4,9 +4,9 @@
 | Registration                     | ✅         | ✅          | ✅             | ✅  |
 | Login                            | ✅         | ✅          | ✅             | ✅  |
 | Recovery pass                    | ✅         | ✅          | ✅             | ❌  |
-| Event List                       | ✅         | ✅          | ✅             | ✅  |
-| Event Details                    | ✅         | ✅          | ✅             | ✅  |
-| Join event                       | ✅         | ✅          | ✅             | ❌  |
+| Event List                       | ⚠️         | ✅          | ✅             | ✅  |
+| Event Details                    | ⚠️         | ✅          | ✅             | ✅  |
+| Join event                       | ⚠️         | ✅          | ✅             | ❌  |
 | My Events (Attendee)             | ✅         | ✅          | ✅             | ❌  |
 | My Events (Attendee) Details     | ✅         | ✅          | ✅             | ❌  |
 | Create Event                     | ❌         | ✅          | ⚠️             | ❌  |
