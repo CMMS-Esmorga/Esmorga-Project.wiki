@@ -4,9 +4,12 @@
 | Registration                     | ✅         | ✅          | ✅             | ✅  |
 | Login                            | ✅         | ✅          | ✅             | ✅  |
 | Recovery pass                    | ✅         | ✅          | ✅             | ❌  |
-| Event List                       | ⚠️         | ✅          | ✅             | ✅  |
-| Event Details                    | ⚠️         | ✅          | ✅             | ✅  |
-| Join event                       | ⚠️         | ✅          | ✅             | ❌  |
+| Poll List                       | ❌         | ✅          | ✅             | ?  |
+| Poll Details                    | ❌         | ✅          | ✅             | ?  |
+| Vote poll                       | ❌         | ✅          | ✅             | ?  |
+| Event List                       | ✅         | ✅          | ✅             | ✅  |
+| Event Details                    | ✅         | ✅          | ✅             | ✅  |
+| Join event                       | ✅         | ✅          | ✅             | ❌  |
 | My Events (Attendee)             | ✅         | ✅          | ✅             | ❌  |
 | My Events (Attendee) Details     | ✅         | ✅          | ✅             | ❌  |
 | Create Event                     | ❌         | ✅          | ⚠️             | ❌  |
