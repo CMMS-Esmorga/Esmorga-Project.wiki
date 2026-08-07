@@ -3,6 +3,7 @@
 | Guest user mode                  | ✅         | ✅          | ✅             | ✅  |
 | Registration                     | ✅         | ✅          | ✅             | ✅  |
 | Login                            | ✅         | ✅          | ✅             | ✅  |
+| Logout                           | ✅         | ✅          | ✅             | ❌  |
 | Recovery pass                    | ✅         | ✅          | ✅             | ❌  |
 | Poll List                       | ❌         | ✅          | ✅             | ?  |
 | Poll Details                    | ❌         | ✅          | ✅             | ?  |
@@ -13,7 +14,8 @@
 | My Events (Attendee)             | ✅         | ✅          | ✅             | ❌  |
 | My Events (Attendee) Details     | ✅         | ✅          | ✅             | ❌  |
 | Create Event                     | ❌         | ✅          | ⚠️             | ❌  |
-| Profile                          | ⚠️         | ✅          | ✅             | ❌  |
-| My Events (Admin)                | ?          | ✅          | ?              | ❌  |
-| My Events (Admin) Details        | ?          | ✅          | ?              | ❌  |
+| Profile                          | ✅         | ✅          | ✅             | ❌  |
+| Change password                  | ❌         | ✅          | ✅             | ❌  |
+| My Events (Admin)                | ❌          | ✅          | ?              | ❌  |
+| My Events (Admin) Details        | ❌          | ✅          | ?              | ❌  |
 | My Events (Admin) Attendees      | ❌         | ✅          | ✅             | ❌  |
