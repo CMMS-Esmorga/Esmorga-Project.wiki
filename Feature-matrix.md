@@ -13,9 +13,9 @@
 | Join event                       | ✅         | ✅          | ✅             | ❌  |
 | My Events (Attendee)             | ✅         | ✅          | ✅             | ❌  |
 | My Events (Attendee) Details     | ✅         | ✅          | ✅             | ❌  |
-| Create Event                     | ❌         | ✅          | ⚠️             | ❌  |
+| Create Event                     | ❌         | ✅          | ✅             | ❌  |
 | Profile                          | ✅         | ✅          | ✅             | ❌  |
 | Change password                  | ❌         | ✅          | ✅             | ❌  |
-| My Events (Admin)                | ❌          | ✅          | ?              | ❌  |
-| My Events (Admin) Details        | ❌          | ✅          | ?              | ❌  |
+| My Events (Admin)                | ❌          | ✅          | ✅              | ❌  |
+| My Events (Admin) Details        | ❌          | ✅          | ✅              | ❌  |
 | My Events (Admin) Attendees      | ❌         | ✅          | ✅             | ❌  |
