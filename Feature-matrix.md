@@ -1,6 +1,7 @@
 | Feature                          | iOS Native | iOS Flutter | Android Native | KMP |
 |----------------------------------|------------|-------------|----------------|-----|
 | Guest user mode                  | ✅         | ✅          | ✅             | ✅  |
+| Home with tab menu               | ✅          | ✅          | ✅             | ❌  |
 | Registration                     | ✅         | ✅          | ✅             | ✅  |
 | Login                            | ✅         | ✅          | ✅             | ✅  |
 | Logout                           | ✅         | ✅          | ✅             | ❌  |
