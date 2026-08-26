@@ -6,9 +6,9 @@
 | Login                            | ✅         | ✅          | ✅             | ✅  |
 | Logout                           | ✅         | ✅          | ✅             | ❌  |
 | Recovery pass                    | ✅         | ✅          | ✅             | ❌  |
-| Poll List                       | ❌         | ✅          | ✅             | ?  |
-| Poll Details                    | ❌         | ✅          | ✅             | ?  |
-| Vote poll                       | ❌         | ✅          | ✅             | ?  |
+| Poll List                       | ❌         | ✅          | ✅             | ❌  |
+| Poll Details                    | ❌         | ✅          | ✅             | ❌  |
+| Vote poll                       | ❌         | ✅          | ✅             | ❌  |
 | Event List                       | ✅         | ✅          | ✅             | ✅  |
 | Event Details                    | ✅         | ✅          | ✅             | ✅  |
 | Join event                       | ✅         | ✅          | ✅             | ❌  |
