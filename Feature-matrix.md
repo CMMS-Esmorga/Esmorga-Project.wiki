@@ -19,6 +19,6 @@
 |     - Show attendees | Yes 🚀   | ❌           | ✅          | ✅             | ❌  |
 | Create Event                     | No ⚙️    | ❌       | ✅          | ✅             | ❌  |
 | Profile                          | Yes 🚀   | ✅         | ✅          | ✅             | ❌  |
-| Change password                  | ❌         | ✅          | ✅             | ❌  |
+| Change password                  | Yes 🚀   | ❌         | ✅          | ✅             | ❌  |
 | My Events (Admin)                | No ⚙️    | ❌          | ❌          | ❌              | ❌  |
 | My Events (Admin) Details        | No ⚙️    | ❌          | ❌          | ❌              | ❌  |
