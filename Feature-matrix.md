@@ -1,22 +1,24 @@
-| Feature                          | iOS Native | iOS Flutter | Android Native | KMP |
-|----------------------------------|------------|-------------|----------------|-----|
-| Guest user mode                  | ✅         | ✅          | ✅             | ✅  |
-| Home with tab menu               | ✅          | ✅          | ✅             | ❌  |
-| Registration                     | ✅         | ✅          | ✅             | ✅  |
-| Login                            | ✅         | ✅          | ✅             | ✅  |
-| Logout                           | ✅         | ✅          | ✅             | ❌  |
-| Recovery pass                    | ✅         | ✅          | ✅             | ❌  |
-| Poll List                       | ❌         | ✅          | ✅             | ❌  |
-| Poll Details                    | ❌         | ✅          | ✅             | ❌  |
-| Vote poll                       | ❌         | ✅          | ✅             | ❌  |
-| Event List                       | ✅         | ✅          | ✅             | ✅  |
-| Event Details                    | ✅         | ✅          | ✅             | ✅  |
-| Join event                       | ✅         | ✅          | ✅             | ❌  |
-| My Events (Attendee)             | ✅         | ✅          | ✅             | ❌  |
-| My Events (Attendee) Details     | ✅         | ✅          | ✅             | ❌  |
-| Create Event                     | ❌         | ✅          | ✅             | ❌  |
-| Profile                          | ✅         | ✅          | ✅             | ❌  |
+| Feature                          | Released | iOS Native | iOS Flutter | Android Native | KMP |
+|----------------------------------|----------|------------|-------------|----------------|-----|
+| Guest user mode                  | Yes 🚀   | ✅         | ✅          | ✅             | ✅  |
+| Home with tab menu               | Yes 🚀   | ✅          | ✅          | ✅             | ❌  |
+| Registration                     | Yes 🚀   | ✅         | ✅          | ✅             | ✅  |
+| Login                            | Yes 🚀   | ✅         | ✅          | ✅             | ✅  |
+| Logout                           | Yes 🚀   | ✅         | ✅          | ✅             | ❌  |
+| Recovery pass                    | Yes 🚀   | ✅         | ✅          | ✅             | ❌  |
+| Poll List                        | No ⚙️    | ❌         | ✅          | ✅             | ❌  |
+| Poll Details                     | No ⚙️    | ❌         | ✅          | ✅             | ❌  |
+| Vote poll                        | No ⚙️    | ❌         | ✅          | ✅             | ❌  |
+| Event List                       | Yes 🚀   | ✅         | ✅          | ✅             | ✅  |
+| Event Details                    | Yes 🚀   | ✅         | ✅          | ✅             | ✅  |
+| Join event                       | Yes 🚀   | ✅         | ✅          | ✅             | ❌  |
+| My Events (Attendee)             | Yes 🚀   | ✅         | ✅          | ✅             | ❌  |
+| My Events (Attendee) Details     | Yes 🚀   | ✅          | ✅          | ✅             | ❌  |
+| Event details (Explore + My Events) | Yes 🚀   | ⚠️          | ✅          | ✅             | ❌  |
+|     - Show join deadline | Yes 🚀   | ❌           | ✅          | ✅             | ❌  |
+|     - Show attendees | Yes 🚀   | ❌           | ✅          | ✅             | ❌  |
+| Create Event                     | No ⚙️    | ❌       | ✅          | ✅             | ❌  |
+| Profile                          | Yes 🚀   | ✅         | ✅          | ✅             | ❌  |
 | Change password                  | ❌         | ✅          | ✅             | ❌  |
-| My Events (Admin)                | ❌          | ✅          | ✅              | ❌  |
-| My Events (Admin) Details        | ❌          | ✅          | ✅              | ❌  |
-| My Events (Admin) Attendees      | ❌         | ✅          | ✅             | ❌  |
+| My Events (Admin)                | No ⚙️    | ❌          | ❌          | ❌              | ❌  |
+| My Events (Admin) Details        | No ⚙️    | ❌          | ❌          | ❌              | ❌  |
