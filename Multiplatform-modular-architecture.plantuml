@@ -1,0 +1,76 @@
+@startuml Esmorguitecture Multiplatform Modular Architecture (proposal)
+
+title Esmorga Multiplatform Modular Architecture (proposal)
+
+package "Higher-level Modules" as HLM {
+
+    package Common {
+        [CommonDomain] as CMD
+        [CommonUI] as CMUI
+        [CommonInfra] as CMINF 
+        [DI Common 🐙] as DIC
+        CMUI -[hidden]u-> CMD
+        CMINF -[hidden]u-> CMD
+        CMINF .u.> CMD
+    }
+
+    package "Functional Module 1" as M1 {
+        [Facade 1] as F1
+        [DI 1 🐙] as DI1
+        [UI 1] as UI1
+        component "Infra 1" as INF1
+        [Domain 1] as DOM1
+        F1 .r.> DI1
+        F1 .u.> UI1
+        UI1 .u.> DOM1
+        INF1 .u.> DOM1
+        UI1 -r[hidden]-> INF1
+    }
+
+    package "Functional Module 2" as M2 {
+        [Facade 2] as F2
+        [DI 2 🐙] as DI2
+        [UI 2] as UI2
+        component "Infra 2" as INF2
+        [Domain 2] as DOM2
+        F2 .r.> DI2
+        F2 .u.> UI2
+        UI2 .u.> DOM2
+        INF2 .u.> DOM2
+        UI2 -l[hidden]-> INF2
+    }
+
+}
+
+package "Lower-level Modules" {
+
+    package Main {
+        [App] as App
+        [DI 🐙] as ADI
+        App .r.> ADI
+    }
+
+    package Foundation {
+        [Module] as CMM
+        [Foundation 1]
+        [Foundation 2]
+    }
+    Main .r.> Foundation
+
+}
+
+Main .u.> F1
+Main .u.> F2
+
+DOM1 .u.> CMD
+DOM2 .u.> CMD
+
+INF1 ..> CMINF
+INF2 ..> CMINF
+
+UI1 ..> CMUI
+UI2 ..> CMUI
+
+HLM .d.> Foundation
+
+@enduml
