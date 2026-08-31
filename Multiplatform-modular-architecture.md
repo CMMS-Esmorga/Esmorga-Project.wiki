@@ -1,6 +1,6 @@
 Relates to issue CMMS-Esmorga/Esmorga-Project#24
 
-Main aspects:
+# Main aspects
 
 1. There are vertical and horizontal modules:
     - Vertical modules contain a complete piece of functionality.
@@ -28,4 +28,11 @@ Main aspects:
     - React Native (to be considered).
 1. Kotlin MultiPlatform (KMP) modules are packaged in an umbrella KMP module.
     - Flutter modules are packaged in an umbrella Flutter app.
+1. DI (Dependency Injection) components in each module can depend on any other componet in the module (in order to instantiate/inject it).
 
+
+# Component diagram
+
+See source at https://raw.githubusercontent.com/wiki/CMMS-Esmorga/Esmorga-Project/Multiplatform-modular-architecture.plantuml
+
+![architecture proposal component diagram](https://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/CMMS-Esmorga/Esmorga-Project/Multiplatform-modular-architecture.plantuml)
