@@ -4,15 +4,42 @@ This guide describes the steps required to integrate push notifications into the
 
 ## Architecture
 
-```text
-Mobile App (iOS / Android)
-        │
-        ▼
-    OneSignal
-        │
-        ├── Firebase Cloud Messaging (Android)
-        │
-        └── Apple Push Notification Service (iOS)
+```mermaid
+flowchart LR
+  subgraph backendLayer[Esmorga]
+    direction TB
+    backend[Mobile Backend]
+  end
+
+  oneSignal[OneSignal]
+
+  subgraph providers[Push Providers]
+    direction TB
+    fcm[Firebase Cloud Messaging]
+    apns[Apple Push Notification service]
+  end
+
+  subgraph mobileApps[Mobile Apps]
+    direction TB
+    subgraph androidApp[Android]
+      direction TB
+      android[Android App] --> androidSdk[OneSignal SDK]
+    end
+    subgraph iosApp[iOS]
+      direction TB
+      ios[iOS App] --> iosSdk[OneSignal SDK]
+    end
+  end
+
+  android <--> |API requests| backend
+  ios <--> |API requests| backend
+  backend -->|Send notification| oneSignal
+  oneSignal --> fcm
+  oneSignal --> apns
+  fcm -->|Deliver push| androidSdk
+  apns -->|Deliver push| iosSdk
+  androidSdk -.->|Initialise and register| oneSignal
+  iosSdk -.->|Initialise and register| oneSignal
 ```
 
 ## Prerequisites
@@ -34,7 +61,7 @@ ONESIGNAL_APP_ID=<one-signal-app-id>
 ONESIGNAL_REST_API_KEY=<one-signal-rest-api-key>
 ```
 
-> [!CAUTION]
+> ⚠️ **Caution**
 > Never commit OneSignal API keys, Firebase service-account files, or APNs authentication keys to Git.
 
 ---
@@ -63,7 +90,7 @@ com.mobilestudio.esmorga
 
 Download `google-services.json` and add it to the Android application as required by its build configuration.
 
-> [!NOTE]
+> ℹ️ **Note**
 > `google-services.json` is used by the Android application. It is different from the Firebase service-account JSON uploaded to OneSignal.
 
 ## 3. Enable Firebase Cloud Messaging
@@ -107,7 +134,7 @@ Settings
 
 Upload the Firebase service-account JSON file and save the configuration.
 
-> [!CAUTION]
+> ⚠️ **Caution**
 > The service-account JSON contains a private key. Do not add it to the application, upload it to a GitHub repository, or share it through an issue.
 
 ## 6. Add and Initialise the OneSignal SDK
@@ -276,7 +303,7 @@ Initialise OneSignal using the OneSignal App ID and request notification permiss
 5. Verify that the iOS subscription appears.
 6. Send a test notification directly from the OneSignal dashboard.
 
-> [!NOTE]
+> ℹ️ **Note**
 > Sending the first test notification from the OneSignal dashboard avoids introducing the backend as an additional source of errors during initial validation.
 
 ---
@@ -404,9 +431,17 @@ The exact OneSignal API request should follow the current OneSignal REST API doc
 5. Log the resulting OneSignal notification identifier.
 6. Handle and report API errors without exposing credentials.
 
-Example structure:
+Install Axios in the backend service:
+
+```bash
+npm install axios
+```
+
+Example implementation:
 
 ```javascript
+const axios = require('axios');
+
 export class NotificationService {
   constructor({ appId, apiKey, environment }) {
     this.appId = appId;
@@ -437,37 +472,59 @@ export class NotificationService {
       },
     };
 
-    return this.send(payload);
+    const notificationId = await this.send(payload);
+    console.info('OneSignal notification sent', { notificationId, eventId: event.id });
+    return notificationId;
   }
 
   async send(payload) {
-    // Call the current OneSignal notification REST endpoint here.
+    try {
+      const response = await axios.post(
+        'https://api.onesignal.com/notifications',
+        payload,
+        {
+          headers: {
+            Authorization: `Key ${this.apiKey}`,
+            'Content-Type': 'application/json',
+          },
+        },
+      );
+
+      return response.data.id;
+    } catch (error) {
+      console.error('Unable to send OneSignal notification', {
+        status: error.response?.status,
+        response: error.response?.data,
+      });
+      throw error;
+    }
   }
 }
 ```
 
+Create the service using backend configuration. The `APP_ENV` value must match the `environment` tag set by the mobile applications:
+
+```javascript
+const notificationService = new NotificationService({
+  appId: process.env.ONESIGNAL_APP_ID,
+  apiKey: process.env.ONESIGNAL_REST_API_KEY,
+  environment: process.env.APP_ENV,
+});
+
+await notificationService.sendNewEventNotification(event);
+```
+
 ## Suggested Application Flow
 
-```text
-Create Event
-    │
-    ▼
-Validate Request
-    │
-    ▼
-Persist Event
-    │
-    ▼
-Publish Notification Command
-    │
-    ▼
-Notification Service
-    │
-    ▼
-OneSignal REST API
-    │
-    ├── FCM
-    └── APNs
+```mermaid
+flowchart TD
+  createEvent[Create Event] --> validateRequest[Validate Request]
+  validateRequest --> persistEvent[Persist Event]
+  persistEvent --> publishCommand[Publish Notification Command]
+  publishCommand --> notificationService[Notification Service]
+  notificationService --> oneSignal[OneSignal REST API]
+  oneSignal --> fcm[FCM]
+  oneSignal --> apns[APNs]
 ```
 
 Potential notification use cases include:
@@ -534,7 +591,7 @@ AuthKey_*.p8
 !.env.example
 ```
 
-> [!NOTE]
+> ℹ️ **Note**
 > Ignore rules reduce accidental commits, but they are not a replacement for secure secret storage.
 
 ## Least Privilege
